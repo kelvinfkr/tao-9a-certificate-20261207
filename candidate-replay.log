@@ -1,0 +1,6 @@
+[PASS] Verified M > M_Sparks: root=3.258840745097657012703689199287 (vs Sparks 3.258840743626256307481363428131), sidePairs=110168669, pointPairs=430242, tailChecks=379320 in 2.74s
+[PASS NC:bad_factor] Correctly rejected (Duplicate vertex in new 5D factor): Duplicate vertex in factor F[24]
+[PASS NC:bad_edit] Correctly rejected (Incompatible side-code edit breaks row separation): Side row separation failed at k=4, row=2
+[PASS NC:bad_sidecount] Correctly rejected (Forged +1 in sideCounts Q_4): sideCounts mismatch at k=4
+[PASS NC:bad_root] Correctly rejected (Corrupted last digit of 700th root): Strict root enclosure failed
+ALL 4 NEGATIVE CONTROLS PASSED
